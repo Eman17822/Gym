@@ -1,0 +1,801 @@
+.fix-clear {
+    clear: both;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+#home {
+    background-color: lightcyan;
+    height: 100vh;
+
+    padding-top: 50px;
+
+}
+
+.header {
+    background-color: #c3c2e9;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+}
+
+.logo {
+    color: #17159b;
+}
+
+.first {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0 24px;
+    float: left;
+    width: 40%;
+}
+
+.navbar {
+    float: left;
+    margin: 0;
+    width: 50%;
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-top: 10px;
+    direction: none;
+    float: left;
+}
+
+.navbar ul li a {
+    padding: 6px 15px;
+    border-radius: 20px;
+    color: black;
+    text-decoration: none;
+
+}
+
+
+.navbar ul li a:hover {
+    background-color: #ffffff;
+    color: #5250df;
+}
+
+.left {
+    width: 50%;
+    float: left;
+    margin: 30px auto;
+
+}
+
+h1 {
+    margin: 20px;
+    font-size: 55px;
+    padding: 20px;
+    border: 2px;
+}
+
+h1 span {
+    color: rgb(104, 104, 224);
+}
+
+.right {
+    width: 45%;
+    float: right;
+    margin: 40px auto;
+    padding: 10px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    position: 0;
+
+}
+
+.bord {
+    width: 80%;
+    border: 2px slategray solid;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 40px;
+    margin-left: 30px;
+    position: relative;
+}
+
+.off {
+    position: absolute;
+    bottom: 0;
+    left: 40px;
+    right: 0;
+    top: 40px;
+}
+
+.off span {
+    background-color: #8381f7;
+    border-radius: 13px;
+    padding: 5px;
+}
+
+.bord img {
+    width: 95%;
+    border-radius: 20px;
+    margin-left: 10px;
+
+}
+
+.professional span {
+    background-color: rgb(24, 186, 226);
+    padding: 4px 12px;
+    margin-right: 10px;
+    border: 1 cornflowerblue;
+    border-radius: 10px;
+}
+
+.Experience p {
+    font-size: 20px;
+    margin: 10px;
+}
+
+.salary {
+    margin: 10px;
+    padding: 10px;
+}
+
+.salary .salary1 {
+    font-size: 40px;
+}
+
+.salary .salary2 {
+    font-size: 30px;
+}
+
+.save {
+    color: rgb(168, 0, 0);
+    background-color: rgb(238, 195, 195);
+    padding: 4px 12px;
+    margin-right: 10px;
+    border: 1 cornflowerblue;
+    border-radius: 10px;
+
+}
+
+.button1,
+.button2 {
+    width: 90%;
+    height: 60px;
+    border-radius: 25px;
+    font-size: 18px;
+    margin: 10px auto;
+    transition-property: width;
+}
+
+.button1:hover {
+    height: 65px;
+    width: 92%;
+}
+
+.button2:hover {
+    height: 65px;
+    width: 92%;
+}
+
+.button1 {
+    color: white;
+    background-color: cornflowerblue;
+}
+
+
+/* Specifications */
+
+#Specifications {
+    background-color: cornsilk;
+
+}
+
+.title-compar {
+    text-align: center;
+}
+
+.title-compar h2 {
+    margin-top: 0;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.title-compar span {
+    color: #5250df;
+}
+
+table {
+    background-color: #e4ecf0;
+}
+
+.table {
+    margin: 30px auto;
+    width: 90%;
+    border-radius: 50px;
+    padding: 30px;
+    border-collapse: collapse;
+
+}
+
+.table td th {
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    padding: 12px;
+
+}
+
+.table tr {
+    border-bottom: 1px solid #b8aaaa;
+
+}
+
+.table tr td {
+    margin: 80px;
+    padding: 30px;
+}
+
+.item {
+    background-color: rgb(24, 186, 226);
+    padding: 4px 12px;
+    margin-right: 10px;
+    border: 1 cornflowerblue;
+    border-radius: 10px;
+
+}
+
+.item1 {
+    color: red;
+}
+
+.bold {
+    font-size: 30px;
+}
+
+.bold1 {
+    font-size: 30px;
+    color: #17159b;
+}
+
+.table td:nth-child(2),
+.table th:nth-child(2) {
+    background-color: rgb(192, 208, 238);
+    font-weight: 600;
+}
+
+.text-red {
+    color: rgb(17, 147, 187);
+}
+
+.text-camera {
+    color: rgb(44, 175, 175);
+}
+
+.text-battery {
+    color: green;
+}
+
+.text-range {
+    color: orangered;
+}
+
+.text-gauge {
+    color: red;
+}
+
+.text-halved {
+    color: cornflowerblue;
+}
+
+.text-balanced {
+    color: #5250df;
+}
+
+.text-rain {
+    color: #2d2ab3;
+}
+
+.taxt-sign {
+    color: rgb(211, 211, 14);
+}
+
+.fa-star {
+    color: gold;
+}
+
+.fa-star-half-stroke {
+    color: gold;
+}
+
+.cup {
+    background-color: aquamarine;
+    color: green;
+    border: 1px solid;
+    width: 25%;
+    margin: auto;
+    text-align: center;
+
+}
+
+
+/* Rating & Reviews */
+#RatingReviews {
+    background-color: gainsboro;
+    position: relative;
+
+}
+
+.titel1 {
+    text-align: center;
+}
+
+.titel1 h2 {
+    margin-top: 0;
+    font-size: 40px;
+
+}
+
+.titel1 span {
+    color: #5250df;
+}
+
+.reviews {
+    position: sticky;
+    top: 0;
+    float: left;
+    padding: 20px;
+    background-color: #f5efef;
+    margin: 20px;
+    border: #86739b 1px solid;
+    border-radius: 20px;
+    text-align: center;
+    width: 25%
+}
+
+.reviews h3 {
+    font-size: 50px;
+}
+
+.reviews,
+.fa-star {
+    font-size: 20px;
+}
+
+.card {
+    width: 30%;
+    height: 500px;
+    border: 1px cadetblue solid;
+    background-color: cornsilk;
+}
+
+.coler-recommend {
+    width: 65%;
+    height: 13px;
+    background-color: rgb(194, 190, 190);
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+.right-text, .left-text {
+  width: 20px;
+  text-align: center;
+}
+.right-text {
+    position: absolute;
+    right: 50px;
+}
+
+.left-text {
+    position: absolute;
+    left: 40px;
+}
+
+.coler-yello {
+    width: 78%;
+    height: 13px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+.coler-yello1 {
+    width: 15%;
+    height: 13px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+.coler-recommend1 {
+    width: 65%;
+    height: 13px;
+    background-color: rgb(194, 190, 190);
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 15px;
+
+}
+
+.coler-yello2 {
+    width: 5%;
+    height: 13px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+.coler-recommend2 {
+    width: 65%;
+    height: 13px;
+    background-color: rgb(194, 190, 190);
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 15px;
+
+}
+
+.coler-yello3 {
+    width: 2%;
+    height: 13px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+.coler-recommend3 {
+    width: 65%;
+    height: 13px;
+    background-color: rgb(194, 190, 190);
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 15px;
+
+}
+
+.coler-yello4 {
+    width: 1%;
+    height: 13px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+.coler-recommend4 {
+    width: 65%;
+    height: 13px;
+    background-color: rgb(194, 190, 190);
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 15px;
+
+}
+
+.text-left {
+    float: left;
+}
+
+.text-right {
+    float: right;
+}
+
+.card-info {
+    width: 65%;
+    float: left;
+    margin: 20px;
+
+}
+
+.card-info img {
+    margin-top: 20px;
+    width: 60px;
+    border-radius: 50%;
+    border: cornflowerblue 1px solid;
+}
+
+.Marcus,
+.Thomas,
+.David,
+.Kyle {
+    padding: 40px;
+    background-color: #f5efef;
+    border: 1px solid cadetblue;
+    margin: 20px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.mar-img img {
+    float: left;
+}
+
+.marc-info {
+    float: right;
+    width: 80%;
+}
+
+.left-info {
+    position: absolute;
+    top: 25px;
+    right: 10px;
+
+}
+
+.left-info span {
+    color: #080679;
+    background-color: #b6b5e4;
+    border-radius: 8px;
+
+}
+
+.img-info {
+    float: left;
+    width: 60%;
+}
+
+.button-info {
+    border: 1px cadetblue solid;
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    border-radius: 30px;
+
+}
+
+.button-color {
+    margin: 40px 40%;
+}
+
+.button-info:hover {
+    color: #ffffff;
+    background-color: #5250df;
+}
+
+/* RelatedProducts */
+#RelatedProducts {
+
+    background-color: khaki;
+}
+
+.title3 {
+    text-align: center;
+}
+
+.title3 h2 {
+    margin-top: 0;
+    font-size: 40px;
+
+}
+
+.title3 span {
+    color: #5250df;
+}
+
+.card {
+    width: 19%;
+    float: left;
+    margin: 18px;
+    padding: 18px;
+    background-color: white;
+    border: 1px rgb(189, 184, 221) solid;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+
+}
+
+.card img {
+    width: 97%;
+    border-radius: 20px;
+    transition-property: width;
+    transition: transform 0.3s;
+}
+
+.card img:hover {
+    width: 100%;
+}
+
+.butt {
+    width: 30%;
+    margin: auto;
+
+}
+
+.button3 {
+
+    height: 55px;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 30px;
+    color: #5250df;
+    font-size: 18px;
+    border: 1px solid blue;
+    text-align: center;
+
+}
+
+.button3:hover {
+    background-color: #2d2ab3;
+    color: white;
+}
+
+.button-card {
+    background-color: #5250df;
+    border-radius: 15px;
+    border: 1px solid rgb(41, 74, 136);
+    height: 25px;
+}
+
+.botton-center {
+    margin: auto 40%;
+}
+
+.Accessory {
+    position: absolute;
+}
+
+.Accessory span {
+    background-color: green;
+    padding: 5px;
+    border-radius: 8px;
+    top: 0px;
+    left: 10px;
+    right: 0px;
+    bottom: 20p;
+
+}
+
+.Essential {
+    position: absolute;
+}
+
+.Essential span {
+    background-color: rgb(97, 226, 97);
+    padding: 5px;
+    border-radius: 8px;
+    top: 0px;
+    left: 10px;
+    right: 0px;
+    bottom: 20p;
+}
+
+.Power {
+    position: absolute;
+}
+
+.Power span {
+    background-color: rgb(25, 156, 196);
+    padding: 5px;
+    border-radius: 8px;
+    top: 0px;
+    left: 10px;
+    right: 0px;
+    bottom: 20p
+}
+
+.Safety {
+    position: absolute;
+}
+
+.Safety span {
+    background-color: orangered;
+    padding: 5px;
+    border-radius: 8px;
+    top: 0px;
+    left: 10px;
+    right: 0px;
+    bottom: 20p
+}
+
+/* footer */
+
+#footer {
+    background-color: rgb(32, 30, 30);
+    overflow: hidden;
+    color: #ddd;
+    padding: 64px 0 32;
+    margin: 0;
+
+}
+
+#footer h3 {
+    margin: 40px;
+}
+
+.text-blue {
+    color: #5250df;
+}
+
+a {
+    color: #ddd;
+    text-decoration-line: none;
+}
+
+.DJI,
+.Products,
+.Support,
+.Company {
+    width: 20%;
+    float: left;
+    margin: 15px;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.Company ul {
+    list-style: none;
+}
+
+.Company ul li {
+    margin: 20px;
+}
+
+.Support ul {
+    list-style: none;
+}
+
+.Support ul li {
+    margin: 20px;
+}
+
+.Products ul {
+    list-style: none;
+}
+
+.Products ul li {
+    margin: 20px;
+}
+
+.DJI ul {
+    list-style: none;
+}
+
+.DJI ul li {
+    float: left;
+    margin: 8px;
+}
+
+.copyright {
+    width: 100%;
+    margin-bottom: 70px;
+    margin: 20px;
+}
+
+.copyright p {
+    float: left;
+}
+
+.copyright ul {
+    float: right;
+    list-style: none;
+}
+
+.copyright ul li {
+    margin-right: 20px;
+    float: left;
+
+}
+
+.fa-cc-visa {
+    background-color: blue;
+    color: white;
+    font-size: 35px;
+    width: 50px;
+}
+
+.fa-cc-mastercard {
+    font-size: 35px;
+    width: 50px;
+    background-color: orangered;
+}
+
+.fa-cc-paypal {
+    font-size: 35px;
+    width: 50px;
+    background-color: #5250df;
+}
